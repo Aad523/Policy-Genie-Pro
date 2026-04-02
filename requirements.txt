@@ -4,3 +4,4 @@ nltk
 scikit-learn
 numpy
 matplotlib
+nltk==3.9.1
